@@ -23,7 +23,7 @@ dependencies {
     compileOnly("net.countercraft.movecraft.combat:movecraft-combat:+")
     compileOnly("net.countercraft.movecraft.repair:movecraft-repair:+")
     api("com.sk89q.worldedit:worldedit-core:7.2.9")
-    api("com.sk89q.worldguard:worldguard-bukkit:7.0.7")
+    api("com.sk89q.worldguard:worldguard-bukkit:7.0.21")
 }
 
 group = "net.countercraft.movecraft.worldguard"
